@@ -5,11 +5,10 @@
   "AccountID": "Google_101821758179993355877",
   "BranchID": "dv.branch.1",
   "BranchName": "main",
-  "CommitID": "dv.commit.5",
+  "CommitID": "dv.commit.18",
   "Paused": false,
   "ShouldDownload": false,
   "RepoName": "Charlie_OctopusTag_Unreal26",
   "ReadOnly": false,
-  "DigestMethod": "sha1",
-  "OrganizationTier": "EDUCATION"
+  "DigestMethod": "sha1"
 }
